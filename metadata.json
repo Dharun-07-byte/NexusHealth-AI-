@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Health AI",
+  "description": "Public health AI assistant for evidence-based disease awareness, clinical triage safety, disease tracking, and health guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
